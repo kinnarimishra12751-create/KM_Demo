@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <!-- ==========================================================
+       Kinnari Vijaykumar Mishra - Academic Portfolio
+       Items marked <span class="ph">[Add ...]</span> are placeholders.
+       Replace them with your own details. Everything else comes from the CV.
+       ========================================================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinnari Vijaykumar Mishra | Assistant Professor, Computer Engineering</title>
+  <meta name="description" content="Academic portfolio of Kinnari Vijaykumar Mishra: Assistant Professor in Computer Engineering at Parul University, Manager of the ICT Cell, and PhD scholar.">
+  <meta name="keywords" content="Kinnari Mishra, Assistant Professor, Computer Engineering, Parul University, ICT Cell, Emotion Recognition, Data Mining, PhD">
+  <meta name="author" content="Kinnari Vijaykumar Mishra">
+  <meta property="og:title" content="Kinnari Vijaykumar Mishra | Academic Portfolio">
+  <meta property="og:description" content="Assistant Professor, Computer Engineering | Manager, ICT Cell | PhD Scholar">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="profile.jpg">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="icon-192.png">
+
+  <!-- Fonts and icons (CDN). Remove these two lines for fully offline use. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Loading screen ===== -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p class="loader-text">Loading portfolio&hellip;</p>
+  </div>
+
+  <!-- Scroll progress indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Animated background (drawn by script.js) -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===== Sticky navigation ===== -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Back to top">KM<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Switch to dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. HERO ===== -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Parul University &middot; Vadodara, Gujarat, India</p>
+          <h1>Kinnari Vijaykumar <span class="accent-text">Mishra</span></h1>
+          <p class="designation">Assistant Professor, Computer Engineering &middot; Manager, ICT Cell</p>
+          <p class="tagline" aria-live="polite">
+            <span id="typed-text"></span><span class="type-cursor" aria-hidden="true">|</span>
+          </p>
+          <div class="hero-cta">
+            <!-- Download CV: keep the file name cv.pdf in the same folder -->
+            <a href="cv.pdf" class="btn btn-primary ripple cv-link" download="Kinnari_Mishra_CV.pdf">
+              <i class="fa-solid fa-download" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#contact" class="btn btn-ghost ripple">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact Me
+            </a>
+            <a href="#publications" class="btn btn-ghost ripple">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i> Publications
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-photo reveal">
+          <div class="photo-frame glass">
+            <img src="profile.jpg" alt="Portrait of Kinnari Vijaykumar Mishra" width="500" height="500">
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ===== 2. ABOUT ME ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+        <div class="about-grid">
+          <div class="about-photo reveal">
+            <img src="profile.jpg" alt="Kinnari Vijaykumar Mishra" loading="lazy" width="500" height="500">
+          </div>
+          <div class="about-text glass reveal">
+            <p>
+              I am an Assistant Professor in the Computer Engineering Department at PIET-DS, Parul University,
+              where I have taught since August 2019. Since October 2025 I have also managed the ICT Cell, which
+              supports technology adoption, digital learning and the use of the university's ICT platforms.
+            </p>
+            <p>
+              My research sits at the intersection of machine learning, data mining and emotion recognition.
+              I am currently pursuing a PhD at Parul University, and my work includes emotion recognition for
+              predicting depression severity levels. I have taught since November 2017 and have delivered faculty
+              training in digital tools and e-content development.
+            </p>
+            <ul class="info-list">
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Vadodara (Baroda), Gujarat, India</li>
+              <li><i class="fa-solid fa-language" aria-hidden="true"></i> English, Hindi, Gujarati</li>
+              <li><i class="fa-solid fa-heart" aria-hidden="true"></i> Interests: Reading, Travelling, Designing, Writing</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ===== 3. CAREER SUMMARY ===== -->
+        <div class="subsection reveal" id="summary">
+          <h3 class="subhead"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Career Summary</h3>
+          <p class="lead">
+            To pursue a versatile and goal-oriented career in my specialised area, using my skills for the
+            development of the organisation and growing alongside it.
+          </p>
+          <div class="card-grid three">
+            <div class="glass card reveal">
+              <i class="fa-solid fa-chalkboard-user card-icon" aria-hidden="true"></i>
+              <h4>Teaching &amp; Academia</h4>
+              <p>Lecturer and Assistant Professor across BCA, IT and Computer Engineering programmes, including Saurashtra University and Parul University.</p>
+            </div>
+            <div class="glass card reveal">
+              <i class="fa-solid fa-flask card-icon" aria-hidden="true"></i>
+              <h4>Research &amp; Writing</h4>
+              <p>Nine research publications and three published books on C#, C and data mining.</p>
+            </div>
+            <div class="glass card reveal">
+              <i class="fa-solid fa-network-wired card-icon" aria-hidden="true"></i>
+              <h4>ICT Leadership</h4>
+              <p>Manager of the ICT Cell at Parul University, covering digital learning initiatives and institutional ICT platforms.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 4. EDUCATION TIMELINE ===== -->
+        <div class="subsection" id="education">
+          <h3 class="subhead reveal"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</h3>
+          <div class="timeline">
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date">Since 2024</span>
+                <h4>PhD (Pursuing)</h4>
+                <p class="tl-org">Parul University</p>
+                <p>Research area: emotion recognition for predicting depression severity levels. <span class="ph">[Confirm exact thesis title]</span></p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date">2008 &ndash; 2011</span>
+                <h4>M.C.A. (Master of Computer Applications)</h4>
+                <p class="tl-org">North Gujarat University</p>
+                <p>1st Class with Distinction</p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date"><span class="ph">[Add year]</span></span>
+                <h4><span class="ph">[Add prior degree, e.g. B.Sc / BCA]</span></h4>
+                <p class="tl-org"><span class="ph">[Add institution]</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 5. PROFESSIONAL EXPERIENCE ===== -->
+        <div class="subsection" id="experience">
+          <h3 class="subhead reveal"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Professional Experience</h3>
+          <div class="timeline">
+            <div class="tl-item reveal">
+              <span class="tl-dot tl-dot-accent"></span>
+              <div class="tl-card glass">
+                <span class="tl-date">Oct 2025 &ndash; Present</span>
+                <h4>Manager, ICT Cell</h4>
+                <p class="tl-org">Parul University</p>
+                <ul class="tl-list">
+                  <li>Facilitating technology adoption and digital learning initiatives.</li>
+                  <li>Supporting effective use of institutional ICT platforms, including the Parul University LMS (PULMS).</li>
+                </ul>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date">Aug 2019 &ndash; Present</span>
+                <h4>Assistant Professor, Computer Engineering Dept.</h4>
+                <p class="tl-org">PIET-DS, Parul University</p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date">Nov 2017 &ndash; Mar 2019</span>
+                <h4>Lecturer, BCA Dept.</h4>
+                <p class="tl-org">OMVVIM, Saurashtra University</p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date"><span class="ph">[Add dates]</span></span>
+                <h4>Lecturer, BCA</h4>
+                <p class="tl-org">Dr. Babasaheb Ambedkar Open University, Baroda</p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date"><span class="ph">[Add dates]</span></span>
+                <h4>Visiting Lecturer</h4>
+                <p class="tl-org">Faculty of Family &amp; Community Science, M.S. University, Baroda</p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date"><span class="ph">[Add dates]</span></span>
+                <h4>Lecturer, Information Technology Dept.</h4>
+                <p class="tl-org">Parul Polytechnic Institute, Parul University</p>
+              </div>
+            </div>
+            <div class="tl-item reveal">
+              <span class="tl-dot"></span>
+              <div class="tl-card glass">
+                <span class="tl-date"><span class="ph">[Add dates]</span></span>
+                <h4>Faculty, PGDCA</h4>
+                <p class="tl-org">INFOSOFT, Baroda</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== 6. RESEARCH INTERESTS ===== -->
+        <div class="subsection" id="research">
+          <h3 class="subhead reveal"><i class="fa-solid fa-microscope" aria-hidden="true"></i> Research Interests</h3>
+          <p class="note reveal">Derived from the titles of publications on the CV. <span class="ph">[Confirm or edit]</span></p>
+          <div class="card-grid three">
+            <div class="glass card research-card reveal">
+              <i class="fa-solid fa-face-smile card-icon" aria-hidden="true"></i>
+              <h4>Emotion Recognition</h4>
+              <p>Multimodal emotion recognition and its use in predicting depression severity levels.</p>
+            </div>
+            <div class="glass card research-card reveal">
+              <i class="fa-solid fa-database card-icon" aria-hidden="true"></i>
+              <h4>Data Mining &amp; Analytics</h4>
+              <p>Big data analytics, customer behaviour analysis and predictive analytics.</p>
+            </div>
+            <div class="glass card research-card reveal">
+              <i class="fa-solid fa-comments card-icon" aria-hidden="true"></i>
+              <h4>Text &amp; Opinion Mining</h4>
+              <p>Customer feedback analysis and clustering of customer reviews.</p>
+            </div>
+            <div class="glass card research-card reveal">
+              <i class="fa-solid fa-brain card-icon" aria-hidden="true"></i>
+              <h4>Machine Learning &amp; CNNs</h4>
+              <p>Image classification with modified convolutional neural network architectures.</p>
+            </div>
+            <div class="glass card research-card reveal">
+              <i class="fa-solid fa-sliders card-icon" aria-hidden="true"></i>
+              <h4>Feature Selection &amp; Optimisation</h4>
+              <p>SVM-RFE feature selection and Taguchi parameter optimisation for classifiers.</p>
+            </div>
+            <div class="glass card research-card reveal">
+              <i class="fa-solid fa-user-check card-icon" aria-hidden="true"></i>
+              <h4>Biometrics</h4>
+              <p>Authenticating and recognising people using facial features.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. RESEARCH PUBLICATIONS ===== -->
+    <section id="publications" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Research <span>Publications</span></h2>
+        <p class="note reveal">Venue details are shown where the CV provides them. <span class="ph">[Add DOI / links]</span></p>
+        <div class="card-grid two">
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">August 2020</span>
+            <h4>SVM-RFE Based Feature Selection and Taguchi Parameters Optimization for Multiclass SVM Classifier</h4>
+            <p class="pub-venue">Venue: <span class="ph">[Add journal / conference]</span></p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">July 2021</span>
+            <h4>A Survey on Big Data Analytics with Data Mining</h4>
+            <p class="pub-venue">Venue: <span class="ph">[Add journal / conference]</span></p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">April 2022</span>
+            <h4>A Survey on Customer Behaviour Analysis Using Data Mining</h4>
+            <p class="pub-venue">Venue: <span class="ph">[Add journal / conference]</span></p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">May 2023</span>
+            <h4>A Survey on Smart Cap</h4>
+            <p class="pub-venue">Venue: <span class="ph">[Add journal / conference]</span></p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">April 2024</span>
+            <h4>Customer Feedback Analysis Using Text Mining</h4>
+            <p class="pub-venue">Venue: <span class="ph">[Add journal / conference]</span></p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">April 2024</span>
+            <h4>An Improvised Ideology Based K-Means Clustering Approach for Classification of Customer Reviews</h4>
+            <p class="pub-venue">Venue: <span class="ph">[Add journal / conference]</span></p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">2025</span>
+            <h4>Emotion Recognition for Predicting Depression Severity Levels</h4>
+            <p class="pub-venue">International Conference on Artificial Intelligence and Networking (ICAIN 2025)</p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">2025</span>
+            <h4>AIBRF &ndash; A tool for authenticating and recognizing people using facial features</h4>
+            <p class="pub-venue">Kufa Journal of Engineering</p>
+          </article>
+          <article class="glass card pub-card reveal">
+            <span class="pub-year">2025</span>
+            <h4>Image Classification Using Modified Convolutional Neural Network Architecture</h4>
+            <p class="pub-venue">International Research Journal of Engineering and Technology (IRJET)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. BOOKS & BOOK CHAPTERS ===== -->
+    <section id="books" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Books &amp; <span>Book Chapters</span></h2>
+        <div class="card-grid three">
+          <article class="glass card book-card reveal">
+            <i class="fa-solid fa-book card-icon" aria-hidden="true"></i>
+            <h4>Basics of C# Programming Language</h4>
+            <p class="meta">Publisher: Notion Press</p>
+            <p class="meta">ISBN: 979-888-68435-83</p>
+          </article>
+          <article class="glass card book-card reveal">
+            <i class="fa-solid fa-book card-icon" aria-hidden="true"></i>
+            <h4>C Programming for Everyone</h4>
+            <p class="meta">Publisher: Lambert</p>
+            <p class="meta">ISBN: 978-620-39258-52</p>
+          </article>
+          <article class="glass card book-card reveal">
+            <i class="fa-solid fa-book card-icon" aria-hidden="true"></i>
+            <h4>Data Mining &ndash; Mining of Massive Dataset</h4>
+            <p class="meta">Publisher: Notion Press</p>
+            <p class="meta">ISBN: <span class="ph">[Add ISBN]</span></p>
+          </article>
+          <article class="glass card book-card reveal">
+            <i class="fa-solid fa-feather-pointed card-icon" aria-hidden="true"></i>
+            <h4>Book Chapters</h4>
+            <p class="meta"><span class="ph">[Add chapter titles, book titles and publishers]</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. PATENTS ===== -->
+    <section id="patents" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Patents</h2>
+        <div class="glass card placeholder-card reveal">
+          <i class="fa-solid fa-scroll card-icon" aria-hidden="true"></i>
+          <h4><span class="ph">[Add patents, application numbers and status]</span></h4>
+          <p>No patents are listed on the CV, so none are shown here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10. RESEARCH PROJECTS ===== -->
+    <section id="research-projects" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Research <span>Projects</span></h2>
+        <div class="card-grid two">
+          <article class="glass card project-card reveal">
+            <span class="tag">Co-Principal Investigator</span>
+            <h4>Research proposal on multimodal depression prediction</h4>
+            <p><span class="ph">[Add funding agency, duration and status]</span></p>
+          </article>
+          <article class="glass card project-card reveal">
+            <span class="tag">Doctoral Research</span>
+            <h4>Emotion Recognition for Predicting Depression Severity Levels</h4>
+            <p>PhD research at Parul University (since 2024). <span class="ph">[Add supervisor and expected completion]</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11. GRANTS & FUNDING ===== -->
+    <section id="grants" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Grants &amp; <span>Funding</span></h2>
+        <div class="glass card placeholder-card reveal">
+          <i class="fa-solid fa-coins card-icon" aria-hidden="true"></i>
+          <h4><span class="ph">[Add grants and funding received]</span></h4>
+          <p>No grants or funding are listed on the CV.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 12. AWARDS & HONORS ===== -->
+    <section id="awards" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Awards &amp; <span>Honors</span></h2>
+        <div class="card-grid two">
+          <div class="glass card placeholder-card reveal">
+            <i class="fa-solid fa-trophy card-icon" aria-hidden="true"></i>
+            <h4><span class="ph">[Add awards and honors]</span></h4>
+            <p>No awards are listed on the CV.</p>
+          </div>
+          <div class="glass card reveal">
+            <i class="fa-solid fa-id-badge card-icon" aria-hidden="true"></i>
+            <h4>Professional Memberships</h4>
+            <ul class="tl-list">
+              <li>ISTE Life Member</li>
+              <li>Artificial Intelligence and Machine Learning Association (AMIEE), Life Member</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 13. CERTIFICATIONS ===== -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Certifications</h2>
+        <div class="glass card placeholder-card reveal">
+          <i class="fa-solid fa-certificate card-icon" aria-hidden="true"></i>
+          <h4><span class="ph">[Add certifications, issuing body and year]</span></h4>
+          <p>No certifications are listed on the CV.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 14. FACULTY DEVELOPMENT PROGRAMMES ===== -->
+    <section id="fdp" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Faculty Development <span>Programmes</span></h2>
+        <div class="glass card placeholder-card reveal">
+          <i class="fa-solid fa-user-graduate card-icon" aria-hidden="true"></i>
+          <h4><span class="ph">[Add FDPs attended, with organiser and dates]</span></h4>
+          <p>For FDPs I have delivered as trainer, see <a href="#workshops">Workshops &amp; Training</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 15. WORKSHOPS, CONFERENCES & SEMINARS ===== -->
+    <section id="workshops" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Workshops, Conferences <span>&amp; Seminars</span></h2>
+        <h3 class="subhead reveal"><i class="fa-solid fa-chalkboard" aria-hidden="true"></i> Faculty training delivered</h3>
+        <div class="card-grid two">
+          <div class="glass card reveal">
+            <h4>AI Tools for Research</h4>
+            <p>Training for faculty members on emerging technologies and digital tools.</p>
+          </div>
+          <div class="glass card reveal">
+            <h4>LaTeX &amp; Mentimeter</h4>
+            <p>Training sessions for faculty on LaTeX and the Mentimeter presentation tool.</p>
+          </div>
+          <div class="glass card reveal">
+            <h4>Parul University LMS Modules</h4>
+            <p>Training on the Exam Module and Classroom Module of the Parul University Learning Management System.</p>
+          </div>
+          <div class="glass card reveal">
+            <h4>E-Content Development</h4>
+            <p>Hands-on training in e-content development and digital teaching methodologies.</p>
+          </div>
+        </div>
+        <h3 class="subhead reveal"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Attended &amp; presented</h3>
+        <div class="glass card placeholder-card reveal">
+          <h4><span class="ph">[Add workshops, conferences and seminars: title, organiser, role, date]</span></h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 16. TEACHING EXPERTISE ===== -->
+    <section id="teaching" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Teaching <span>Expertise</span></h2>
+        <p class="lead reveal">Courses taught across BCA, IT, Computer Engineering and PGDCA programmes:</p>
+        <div class="chip-cloud reveal">
+          <span class="chip">C Programming</span>
+          <span class="chip">Introduction to IT Systems</span>
+          <span class="chip">Database Management Systems</span>
+          <span class="chip">.NET Technology</span>
+          <span class="chip">Data Mining</span>
+          <span class="chip">Data Warehouse</span>
+          <span class="chip">Object Oriented Programming with C++</span>
+          <span class="chip">Advanced Database Management Systems</span>
+          <span class="chip">C# Programming Language</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 17. TECHNICAL SKILLS ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Technical <span>Skills</span></h2>
+        <p class="note reveal">
+          Bars show proficiency. The percentages are <span class="ph">placeholders</span>: change the
+          <code>data-level</code> value on each bar to your own self-assessment.
+        </p>
+        <div class="skills-grid">
+          <div class="glass card reveal">
+            <h4>Programming</h4>
+            <div class="skill"><div class="skill-head"><span>ASP.NET with C#</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="90"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>C</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="88"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Python (AI/ML basics)</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="75"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Core Java, Visual Basic</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="70"></div></div></div>
+          </div>
+          <div class="glass card reveal">
+            <h4>AI &amp; Data Science</h4>
+            <div class="skill"><div class="skill-head"><span>Machine Learning &amp; Data Mining</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="85"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>NLP &amp; Sentiment Analysis</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="80"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Data Warehousing &amp; SSIS</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="78"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Data Visualisation &amp; Statistics</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="75"></div></div></div>
+          </div>
+          <div class="glass card reveal">
+            <h4>Web &amp; Databases</h4>
+            <div class="skill"><div class="skill-head"><span>HTML, CSS, JavaScript</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="80"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>SQL Server &amp; SQL</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="88"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>ADO.NET, SEO</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="72"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Oracle, MS Access, FoxPro</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="65"></div></div></div>
+          </div>
+          <div class="glass card reveal">
+            <h4>E-Learning &amp; Academic Tech</h4>
+            <div class="skill"><div class="skill-head"><span>LMS administration &amp; training</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="90"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>E-Content Development</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="88"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Online Examination Systems</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="80"></div></div></div>
+            <div class="skill"><div class="skill-head"><span>Networking &amp; Hardware</span><span class="pct"></span></div><div class="bar"><div class="fill" data-level="70"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 18. SOFTWARE & TOOLS ===== -->
+    <section id="tools" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Software <span>&amp; Tools</span></h2>
+        <div class="chip-cloud reveal">
+          <span class="chip"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> WEKA</span>
+          <span class="chip"><i class="fa-solid fa-square-root-variable" aria-hidden="true"></i> LaTeX</span>
+          <span class="chip"><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Mentimeter</span>
+          <span class="chip"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Parul University LMS</span>
+          <span class="chip"><i class="fa-solid fa-table" aria-hidden="true"></i> SSIS 2012</span>
+          <span class="chip"><i class="fa-solid fa-server" aria-hidden="true"></i> SQL Server 2005</span>
+          <span class="chip"><i class="fa-brands fa-microsoft" aria-hidden="true"></i> MS Office Suite</span>
+          <span class="chip"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Tally</span>
+          <span class="chip"><i class="fa-brands fa-linux" aria-hidden="true"></i> Red Hat Linux</span>
+          <span class="chip"><i class="fa-solid fa-code" aria-hidden="true"></i> Dreamweaver</span>
+          <span class="chip"><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Flutter (project work)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 19. STUDENT GUIDANCE / MENTORSHIP ===== -->
+    <section id="students" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Student Guidance <span>&amp; Mentorship</span></h2>
+        <p class="lead reveal">Student projects I have guided:</p>
+        <div class="card-grid three">
+          <div class="glass card project-card reveal"><span class="tag">PHP, MySQL</span><h4>Tiffiness</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Android, MySQL</span><h4>Mobile App for Milk Delivery</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">HTML, MySQL</span><h4>Web Portal for Lawyers</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Project</span><h4>Multipurpose Services</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Android, MySQL</span><h4>Book Tall App</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Automatic Timetable</span><h4>ATLNG (Automatic Timetable Lab &amp; Notes Generator)</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Project</span><h4>Smart Help</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Project</span><h4>Accident Helper</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Flutter</span><h4>Petify</h4></div>
+          <div class="glass card project-card reveal"><span class="tag">Bootstrap, HTML, CSS</span><h4>Expiration Tracker</h4></div>
+        </div>
+        <div class="glass card placeholder-card reveal" style="margin-top:1.5rem">
+          <h4>Students mentored: <span class="ph">[Add total number and any research or thesis supervision]</span></h4>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 20. ACHIEVEMENTS & STATISTICS ===== -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Achievements <span>&amp; Statistics</span></h2>
+        <div class="stats-grid">
+          <div class="glass counter-card reveal"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><span class="count" data-target="9">0</span><p>Publications</p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-book" aria-hidden="true"></i><span class="count" data-target="3">0</span><p>Books</p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><span class="count" data-target="13">0</span><p>Projects (Done &amp; Guided)</p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span class="count" data-target="7">0</span><p>Positions Held</p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-quote-right" aria-hidden="true"></i><span class="count count-ph">&mdash;</span><p>Citations <span class="ph">[add from Scholar]</span></p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="count count-ph">&mdash;</span><p>Awards <span class="ph">[add]</span></p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-certificate" aria-hidden="true"></i><span class="count count-ph">&mdash;</span><p>Certifications <span class="ph">[add]</span></p></div>
+          <div class="glass counter-card reveal"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><span class="count count-ph">&mdash;</span><p>Students Guided <span class="ph">[add]</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 21. TESTIMONIALS ===== -->
+    <section id="testimonials" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Testimonials</h2>
+        <div class="card-grid two">
+          <blockquote class="glass card testimonial reveal">
+            <p><span class="ph">[Add testimonial text]</span></p>
+            <footer>&mdash; <span class="ph">[Name, designation, organisation]</span></footer>
+          </blockquote>
+          <blockquote class="glass card testimonial reveal">
+            <p><span class="ph">[Add testimonial text]</span></p>
+            <footer>&mdash; <span class="ph">[Name, designation, organisation]</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY (lightbox) ===== -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Gallery</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item reveal">
+            <img src="profile.jpg" alt="Kinnari Vijaykumar Mishra, portrait" loading="lazy" width="500" height="500">
+          </figure>
+          <figure class="gallery-item gallery-ph reveal"><span class="ph">[Add photo: workshop or event]</span></figure>
+          <figure class="gallery-item gallery-ph reveal"><span class="ph">[Add photo: classroom or ICT Cell]</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 22. RESUME DOWNLOAD ===== -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="glass resume-box reveal">
+          <div class="resume-thumb">
+            <img src="resume-thumbnail.png" alt="First page of the CV" loading="lazy" width="300" height="424">
+          </div>
+          <div>
+            <h2 class="section-title left">Resume <span>Download</span></h2>
+            <p>Get the full CV: academic and professional information in one PDF.</p>
+            <a href="cv.pdf" class="btn btn-primary ripple cv-link" download="Kinnari_Mishra_CV.pdf">
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Download CV (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 23-26. CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Get in <span>Touch</span></h2>
+        <div class="contact-grid">
+          <div class="contact-info glass reveal">
+            <div class="contact-photo">
+              <img src="profile.jpg" alt="Kinnari Vijaykumar Mishra" loading="lazy" width="500" height="500">
+            </div>
+            <ul class="contact-list">
+              <li>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <div><strong>Email</strong><a href="mailto:mishrakinnari@gmail.com">mishrakinnari@gmail.com</a></div>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <div><strong>Phone</strong><a href="tel:+919586794434">+91 95867 94434</a></div>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <div>
+                  <strong>Address</strong>
+                  <!-- Only city-level location is shown publicly. To show a full postal address, edit this line. -->
+                  <span>Vadodara (Baroda), Gujarat, India</span>
+                </div>
+              </li>
+            </ul>
+            <!-- Social media links (LinkedIn is filled in; others are placeholders) -->
+            <div class="socials" aria-label="Social media links">
+              <a href="https://www.linkedin.com/in/kinnari-mishra-a211391a4" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" class="is-placeholder" aria-label="Google Scholar (placeholder)" title="Add Google Scholar link"><i class="fa-solid fa-graduation-cap"></i></a>
+              <a href="#" class="is-placeholder" aria-label="ORCID (placeholder)" title="Add ORCID link"><i class="fa-brands fa-orcid"></i></a>
+              <a href="#" class="is-placeholder" aria-label="ResearchGate (placeholder)" title="Add ResearchGate link"><i class="fa-brands fa-researchgate"></i></a>
+              <a href="#" class="is-placeholder" aria-label="GitHub (placeholder)" title="Add GitHub link"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="is-placeholder" aria-label="Scopus (placeholder)" title="Add Scopus link"><i class="fa-solid fa-s"></i></a>
+              <a href="#" class="is-placeholder" aria-label="YouTube (placeholder)" title="Add YouTube link"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" class="is-placeholder" aria-label="X (Twitter) (placeholder)" title="Add X link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal" id="contact-form" novalidate>
+            <!-- Form submission: this opens the visitor's email app with the message filled in.
+                 To receive messages without an email app, replace this with a form backend
+                 (for example Formspree) and set the form's action and method. -->
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="cf-subject">Subject</label>
+              <input id="cf-subject" name="subject" type="text" required>
+            </div>
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" required></textarea>
+            </div>
+            <p class="form-status" id="form-status" role="status"></p>
+            <button type="submit" class="btn btn-primary ripple">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- ===== 26. GOOGLE MAPS PLACEHOLDER ===== -->
+        <div class="map-wrap glass reveal">
+          <!-- To use a specific location, replace the q= value (or paste the embed code from Google Maps). -->
+          <iframe
+            title="Map of Vadodara, Gujarat (placeholder: replace with your office location)"
+            src="https://www.google.com/maps?q=Vadodara,+Gujarat,+India&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 27. FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Kinnari Vijaykumar Mishra. All rights reserved.</p>
+      <p class="footer-sub">Assistant Professor, Computer Engineering &middot; Manager, ICT Cell &middot; Parul University</p>
+      <a href="#home" class="footer-top" aria-label="Back to top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <!-- ===== Floating action buttons ===== -->
+  <div class="fab-group">
+    <a href="mailto:mishrakinnari@gmail.com" class="fab" aria-label="Send email" title="Send email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+    <a href="cv.pdf" class="fab cv-link" download="Kinnari_Mishra_CV.pdf" aria-label="Download CV" title="Download CV"><i class="fa-solid fa-download" aria-hidden="true"></i></a>
+    <button id="back-to-top" class="fab" aria-label="Back to top" title="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+  </div>
+
+  <!-- ===== Lightbox ===== -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
